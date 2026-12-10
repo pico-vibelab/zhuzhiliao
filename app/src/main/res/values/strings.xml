@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Bamboo Cicada</string>
+    <string name="status_auto">Auto-spin</string>
+    <string name="status_idle">Idle</string>
+    <string name="wah_count_label">Wahs</string>
+    <string name="wah_count_value">%1$03d</string>
+    <string name="speed_label">Speed</string>
+    <string name="speed_value">%1$.1f rps</string>
+    <string name="start_spinning">Spin</string>
+    <string name="stop_spinning">Stop</string>
+    <string name="reset_toy">Reset</string>
+    <string name="hello">Hello, Spatial SDK!</string>
+</resources>
